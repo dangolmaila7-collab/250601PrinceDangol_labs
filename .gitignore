@@ -4,3 +4,13 @@ procinfo_static
 datatype_sizes
 memory_segments
 *.out
+task1
+task2
+task3
+task4
+task5
+task1_alive
+task2_identity
+task3_exit
+task4_input
+task5_control
