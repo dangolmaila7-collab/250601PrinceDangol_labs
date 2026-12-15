@@ -1,0 +1,6 @@
+procinfo
+procinfo_dynamic
+procinfo_static
+datatype_sizes
+memory_segments
+*.out

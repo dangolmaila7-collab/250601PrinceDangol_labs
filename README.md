@@ -1,0 +1,6 @@
+# Operating Systems Lab Work
+
+C programs and reports for operating-systems labs, run in Kali Linux.
+
+## Labs
+- [Lab 2.1: C Libraries, Linking, and ELF](lab-02-1/README.md) · [report](lab-02-1/report.md)
