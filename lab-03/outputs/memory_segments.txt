@@ -1,0 +1,10 @@
+=== Memory Segment Address Mapping ===
+
+Global initialized   (Data segment) : 0x555c43e56030
+Global uninitialized (BSS segment)  : 0x555c43e56038
+Local variable       (Stack segment): 0x7ffea7e27a64
+Heap pointer var     (Stack segment): 0x7ffea7e27a58
+Dynamically allocated(Heap segment) : 0x555c5e6ea010
+
+=== Segment Analysis ===
+Address difference (Stack - Heap): 0x2aa24973da54 (46876505397844 bytes)
