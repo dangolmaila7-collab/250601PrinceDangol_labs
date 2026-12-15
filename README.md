@@ -7,3 +7,4 @@ C programs and reports for operating-systems labs, run in Kali Linux.
 - [Lab 2: Investigating Process Lifecycles and OS Interaction](lab-02/README.md) · [report](lab-02/report.md)
 - [Lab 3: Data Types and OS Memory Management](lab-03/README.md) · [report](lab-03/report.md)
 - [Lab 6: Process Creation, Execution and Synchronization](lab-06/README.md) · [report](lab-06/report.md)
+- [Lab 5: Classification of C Functions](lab-05/README.md) · [report](lab-05/report.md)
