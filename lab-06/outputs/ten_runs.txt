@@ -1,0 +1,140 @@
+=== Run 1 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 2 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 3 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 4 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 5 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 6 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 7 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 8 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 9 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
+=== Run 10 ===
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 3] Math: 100 + 200 = 300
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 2] Math: 50 + 25 = 75
+[Parent Process] Forking children to perform parallel calculations...
+
+
+[Parent Process] All children finished their work. Exiting.
