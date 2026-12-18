@@ -1,0 +1,6 @@
+--- OS Kernel Process Table ---
+PID | State | Program Counter | Burst
+-------------------------------------
+101 |   X   |     0x4000      | 50
+102 |   R   |     0x5000      | 30
+103 |   W   |     0x6000      | 80
