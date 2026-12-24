@@ -1,0 +1,15 @@
+Final log_buffer: 33333
+Final log_index : 5
+---
+Final log_buffer: 22222
+Final log_index : 5
+---
+Final log_buffer: 22222
+Final log_index : 5
+---
+Final log_buffer: 33232
+Final log_index : 5
+---
+Final log_buffer: 22222
+Final log_index : 5
+---

@@ -1,0 +1,5 @@
+Final bank_balance: -855540
+Final bank_balance: -926680
+Final bank_balance: 450790
+Final bank_balance: -481340
+Final bank_balance: -210860
