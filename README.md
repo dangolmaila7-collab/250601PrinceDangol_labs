@@ -12,3 +12,5 @@ C programs and reports for operating-systems labs, run in Kali Linux.
 - [Lab 6: Process Creation, Execution and Synchronization](lab-06/README.md) · [report](lab-06/report.md)
 - [Lab 7: Process Control Block (PCB) Table](lab-07/README.md) · [report](lab-07/report.md)
 - [Race Conditions: Thread Creation and Shared Data Hazards](raceconditions/README.md) · [report](raceconditions/report.md)
+
+- [Lesson 5: Mutex and Semaphores](mutex_semaphore/README.md)
